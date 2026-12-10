@@ -89,17 +89,7 @@
         }
       ]
     },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": [
-        {
-          "text": "Los bots simularon testimonios de afectados por los 53 días de bloqueos",
-          "b": true
-        }
-      ]
-      }, 
-    {
+      {
       "type": "paragraph",
       "text":[
         {
@@ -129,6 +119,17 @@
 
       ]
     },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": [
+        {
+          "text": "Los bots simularon testimonios de afectados por los 53 días de bloqueos",
+          "b": true
+        }
+      ]
+      }, 
+  
     {
       "type": "scrolly",
       "layout": "overlay",
